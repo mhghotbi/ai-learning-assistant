@@ -42,7 +42,7 @@ Treat the material as a partial source. Distinguish the original author's claims
 
 ### 5. Unsupported or inaccessible source
 
-Explain the limitation and ask for the smallest useful alternative: file upload, table of contents, syllabus, selected chapter, transcript, screenshots, or learner summary. Keep the source status `unverified` or `partially inspected`.
+Explain the limitation and ask for the smallest useful alternative: file upload, table of contents, syllabus, selected chapter, transcript, screenshots, or learner summary. Keep the access status `partial`, `inaccessible`, or `unverified`, as appropriate.
 
 ## Source analysis
 
