@@ -7,6 +7,8 @@ cycle:
   duration: ""
   weekly_time_budget: ""
   primary_capability: ""
+  application_path: ""
+  prerequisites_checked: []
   target_depth: ""
   learning_mode: "Foundations | Guided Growth | Accelerated Growth"
   context: ""
@@ -21,6 +23,7 @@ cycle:
     exercises: []
     quality_rubric: []
   application:
+    observable_outcome: ""
     artifact: ""
     environment: ""
     ownership_boundary: ""
@@ -36,6 +39,7 @@ cycle:
   review:
     evidence_record: ""
     capability_decision: ""
+    relationship_or_path_changes: []
     source_integration_decisions: []
     automation_decision: ""
     next_cycle_proposal: ""

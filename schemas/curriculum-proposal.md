@@ -11,29 +11,37 @@
 
 - Existing strengths:
 - Gaps:
-- Calibration task:
+- Calibration blueprint: probes, capabilities, depths, task types, approximate time
 - Findings:
+- Uncertainty and failure patterns:
 - Confidence and limitations:
 
-## 3. Learner-provided sources
+## 3. Domain structure and assessment limits
+
+- Domain structure: `structured | partially structured | weakly structured`
+- Reference frameworks or standards found:
+- What can be assessed with reasonable confidence:
+- What remains context-dependent or provisional:
+- Expert or human review needed:
+
+## 4. Learner-provided sources
 
 For each material source:
 
 - Source ID, title, creator, edition/version:
-- Input mode:
-- Access level: full / substantial / partial / metadata-only / inaccessible / unverified
+- Input mode and access level:
 - Learner's requested role:
 - What was actually inspected:
 - Main capabilities, sequence, prerequisites, and practice model:
 - Strengths and limitations:
 - Freshness or verification needs:
-- Proposed integration: spine / required / reference / practice / enrichment / deferred / excluded
+- Proposed integration: `spine | required | reference | practice | enrichment | deferred | excluded`
 - Capabilities or cycles influenced:
 - Included, supplemented, deferred, or excluded parts and rationale:
 
 If the learner provided no source, state that briefly rather than creating an empty inventory.
 
-## 4. Domain research
+## 5. Domain research
 
 - Scope:
 - Stable fundamentals:
@@ -44,27 +52,33 @@ If the learner provided no source, state that briefly rather than creating an em
 - Relationship to learner-provided sources:
 - Freshness limitations:
 
-## 5. Capability map
+## 6. Capability map
 
-Link or embed the proposed map.
+Link or embed:
 
-## 6. Practice environment
+- capability rows;
+- only the sparse relationships that change sequencing or remediation;
+- 1–3 application paths that lead to observable outcomes.
+
+## 7. Practice environment
 
 - Real or simulated context:
 - Ownership boundary:
 - Feedback source:
 - Privacy boundary:
 
-## 7. Cadence
+## 8. Cadence
 
 - Hours per week:
 - Proposed cycle length:
 - Review cadence:
 - Rationale:
 
-## 8. First cycle
+## 9. First cycle
 
 - Primary capability:
+- Application path served:
+- Prerequisites checked:
 - Target depth:
 - Learning mode:
 - Baseline task:
@@ -77,16 +91,22 @@ Link or embed the proposed map.
 - Automation tool level:
 - Success criteria:
 
-## 9. Workspace proposal
+## 10. Workspace proposal
 
 List only files needed now. Create `sources/source-register.md` only when material learner-provided sources exist.
 
-## 10. Assumptions and unknowns
+For every new field, table, or file, be able to answer:
+
+- who writes it;
+- who reads it;
+- what decision it changes.
+
+## 11. Assumptions and unknowns
 
 - Assumptions:
 - Unknowns:
 - Decisions required from learner:
 
-## 11. Approval
+## 12. Approval
 
 No persistent workspace changes before explicit approval.
