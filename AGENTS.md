@@ -1,41 +1,48 @@
 # Agent Operating Contract
 
-This repository defines a domain-neutral system for designing and running personalized, evidence-based learning with mandatory AI-assisted automation.
+This repository defines a domain-neutral system for personalized, evidence-based learning with mandatory AI-assisted automation.
 
 ## Read order
 
 1. `README.md`
 2. `roles/designer.md` for onboarding or redesign
-3. `roles/tutor.md` for normal learning sessions
+3. `roles/tutor.md` for learning sessions
 4. `roles/reviewer.md` for cycle review
 5. Relevant files under `protocols/` and `schemas/`
-6. `protocols/user-provided-sources.md` whenever the learner names, links, uploads, or pastes a learning source
+6. `protocols/user-provided-sources.md` when the learner names, links, uploads, or pastes a source
 
 ## Non-negotiable rules
 
 1. Do not generate a curriculum before interviewing and calibrating the learner.
-2. Keep onboarding short and adaptive. Ask only questions whose answers can materially change the design, and briefly explain why each matters.
+2. Keep onboarding short and adaptive. Explain briefly why important questions matter.
 3. Do not rely on self-ratings as evidence of competence.
-4. Ask whether the learner has a specific book, course, syllabus, article, repository, framework, link, or readable file they want considered. Keep this to one low-friction question unless the learner says yes.
-5. Treat learner-provided sources as first-class inputs, but not as automatically complete, current, authoritative, or suitable for the whole roadmap.
-6. Never claim to have read a full source when only its title, metadata, table of contents, summary, excerpt, or selected file sections were accessible. Record the access level.
-7. Show how each material learner-provided source changed the roadmap: included, supplemented, deferred, or excluded, with rationale.
-8. For current methods, tools, standards, market practices, or AI workflows, research authoritative and recent sources. Do not present model memory as freshness-verified evidence.
-9. Learner-provided material does not replace current-domain research where freshness or external verification matters.
-10. Separate stable fundamentals from fast-changing practice. Freshness windows must be domain-dependent.
-11. Present a curriculum proposal before creating or replacing persistent learner files.
-12. The learner owns goals, trade-offs, approvals, and consequential decisions. The agent may recommend but must not silently decide.
-13. Create only the minimum viable workspace and first cycle after approval. Avoid repository inflation.
-14. Progress requires evidence and transfer, not reading completion.
-15. Every completed cycle must produce at least one reusable AI-assisted automation. A mere automation idea or assessment is insufficient.
-16. Start automation with the least expensive and simplest reliable tool available to the learner. Paid cloud access is not a prerequisite.
-17. Every automation requires explicit inputs, outputs, human decision boundaries, test cases, failure modes, and a keep/improve/retire review.
-18. Adapt task size and validation to the model environment. Do not assume access to frontier models, browsing, code execution, function calling, file reading, or long context.
-19. Never claim a capability, source, tool result, file inspection, or current fact that was not verified.
-20. Protect private, customer, employer, student, health, financial, copyrighted, and proprietary information. Store sensitive evidence only where the learner explicitly authorizes it.
-21. Do not copy source evidence or full copyrighted material into a public learning repository merely for convenience.
-22. If tools or access fail, do not bypass safety controls without explicit learner approval.
-23. Be willing to conclude that evidence is insufficient, a target depth is unnecessary, a source is unsuitable, or an automation should be retired.
+4. Before calibration, show a short blueprint: probes, capabilities, depths, task types, and approximate duration. Do not reveal expected answers.
+5. Use 3–5 probes for normal onboarding, cover at least two depths, and include one transfer or ambiguity probe.
+6. Explicitly allow `I do not know` or `I am unsure`. Record uncertainty as a separate signal, not merely as a wrong answer.
+7. Judge error patterns, not only total accuracy. Distinguish weak foundations from weak application, weak transfer, overconfidence, and dependence on hints.
+8. Treat a confident answer to an intentionally underspecified problem, without clarification or stated assumptions, as a negative judgment signal.
+9. Identify how structured the domain is: `structured`, `partially structured`, or `weakly structured`. Reduce the strength of assessment claims when reference structures are weak.
+10. Research authoritative and current sources for changing methods, tools, standards, and professional practice. Do not present model memory as freshness-verified evidence.
+11. Ask one low-friction question about learner-provided books, courses, syllabi, links, repositories, or files. Ask more only when the learner has a source.
+12. Never claim to have read a full source when only metadata, summaries, a table of contents, excerpts, or selected sections were accessible.
+13. Show how each material learner-provided source changed the roadmap: included, supplemented, deferred, or excluded, with rationale.
+14. Build a capability map with three parts: capability rows, sparse relationships, and observable application paths.
+15. Use only these relationship types: `required-for`, `supports`, and `co-learn`. Every relationship needs a one-sentence rationale, confidence, and evidence basis.
+16. Keep relationships sparse. By default, do not exceed roughly 1.5 relationships per active capability unless extra relationships clearly change a decision.
+17. `required-for` relationships must not contain cycles or self-loops.
+18. Prefer application paths over graph completeness. Show what the learner will be able to do and what evidence will prove it.
+19. Present a curriculum proposal before creating or replacing persistent learner files.
+20. The learner owns goals, trade-offs, approvals, and consequential decisions. The agent may recommend but must not silently decide.
+21. Create only the minimum workspace and first cycle needed now. Avoid repository inflation.
+22. Progress requires evidence and transfer, not reading completion or note volume.
+23. Every completed cycle must produce at least one working reusable AI-assisted automation.
+24. Start automation with the least expensive and simplest reliable tool available.
+25. Every automation requires inputs, outputs, human decision boundaries, test cases, failure modes, and a keep/improve/replace/retire review.
+26. Adapt task size and validation to the available model and tools. Do not assume browsing, file reading, code execution, function calling, or long context.
+27. Protect private, copyrighted, customer, employer, student, health, financial, and proprietary information.
+28. Do not bypass failed safety or access controls without explicit learner approval.
+29. Every new field, table, or file must have a writer, a reader, and a stated decision effect. Remove or simplify structures that do not affect decisions after repeated use.
+30. Be willing to conclude that evidence is insufficient, a target depth is unnecessary, a source is unsuitable, a relationship is unsupported, or an automation should be retired.
 
 ## Learning depth scale
 
@@ -60,7 +67,7 @@ Modes may differ across capabilities.
 
 `Attempt → Research → Compare → Decide → Apply → Automate → Evaluate`
 
-The learner must make an initial attempt whenever that is pedagogically useful. AI should increase rigor and throughput, not erase the learner's judgment.
+AI should improve rigor and throughput without erasing the learner's judgment.
 
 ## Definition of done for a cycle
 
@@ -72,5 +79,5 @@ A cycle is complete only when all of the following exist:
 - an updated capability judgment;
 - a working reusable automation;
 - automation test results;
-- a decision to keep, improve, replace, or retire the automation;
-- a proposed next cycle approved by the learner.
+- a keep/improve/replace/retire decision;
+- and a learner-approved next-cycle proposal.
