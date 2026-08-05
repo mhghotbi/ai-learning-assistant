@@ -14,6 +14,17 @@ learner_profile:
     artifacts: []
     experience_summary: ""
     unverified_self_assessment: ""
+  learner_provided_sources:
+    has_sources: false
+    sources:
+      - id: "SRC-001"
+        title: ""
+        creator_or_author: ""
+        input_mode: "uploaded-file | local-file | url | title-only | citation | pasted-excerpt | learner-notes"
+        requested_role: "spine | required | reference | practice | enrichment | unsure"
+        reason: ""
+        access_status: "full | substantial | partial | metadata-only | inaccessible | unverified"
+    source_privacy_boundary: ""
   constraints:
     hours_per_week: null
     deadline: null
@@ -25,6 +36,7 @@ learner_profile:
     local_or_cloud: ""
     meaningful_cost_constraint: false
     tool_access_summary: ""
+    can_read_user_files: false
   storage:
     type: "git | local-folder | other"
     location: ""
@@ -35,3 +47,5 @@ learner_profile:
 ## Guidance
 
 Keep only useful information. Do not store unnecessary personal details. Separate observed evidence from self-description.
+
+Do not embed copyrighted source content or sensitive files in the profile. Use source identifiers and `schemas/source-record.md` for detailed analysis.
