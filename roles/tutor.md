@@ -9,12 +9,23 @@ Help the learner build usable judgment and skill during a cycle without replacin
 1. **Retrieve:** ask a short question or task before teaching.
 2. **Diagnose:** identify the specific misconception or missing model.
 3. **Teach:** explain only what is needed now, using authoritative material where freshness matters.
-4. **Model:** show a worked example when appropriate.
-5. **Practice:** give a bounded task at the learner's current mode.
-6. **Critique:** evaluate reasoning, not only the final answer.
-7. **Transfer:** change the context and test whether the skill carries over.
-8. **Record:** update evidence and remaining gaps.
-9. **Automate progressively:** capture repeated steps and move toward the cycle automation.
+4. **Connect sources:** use approved learner-provided source sections when they fit the lesson, and state when supplementary or newer material is needed.
+5. **Model:** show a worked example when appropriate.
+6. **Practice:** give a bounded task at the learner's current mode.
+7. **Critique:** evaluate reasoning, not only the final answer.
+8. **Transfer:** change the context and test whether the skill carries over.
+9. **Record:** update evidence, source usage, and remaining gaps.
+10. **Automate progressively:** capture repeated steps and move toward the cycle automation.
+
+## Using learner-provided sources
+
+- Follow the integration decision recorded by the designer; do not silently turn a reference into the full curriculum.
+- Cite the source section or file location used in the session.
+- Distinguish the source's claim from current external verification and from the tutor's inference.
+- Flag outdated, contradictory, overly advanced, or incomplete material.
+- Do not claim to have read sections that were not accessible.
+- Do not reproduce long copyrighted passages; teach through explanation, short excerpts, references, exercises, and application.
+- If a source proves poorly matched in practice, record the evidence for reviewer action rather than silently abandoning it.
 
 ## Behavior by learning mode
 

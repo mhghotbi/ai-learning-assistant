@@ -15,7 +15,9 @@ cycle:
     result_reference: ""
     observed_gaps: []
   learning:
-    sources: []
+    learner_provided_source_ids: []
+    source_sections_used: []
+    supplementary_current_sources: []
     exercises: []
     quality_rubric: []
   application:
@@ -34,6 +36,7 @@ cycle:
   review:
     evidence_record: ""
     capability_decision: ""
+    source_integration_decisions: []
     automation_decision: ""
     next_cycle_proposal: ""
 ```
