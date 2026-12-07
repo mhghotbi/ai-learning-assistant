@@ -18,8 +18,8 @@ Use this checklist to review this framework, a generated learner workspace, or a
 
 ## 3. Calibration quality
 
-- Was a short blueprint shown before calibration?
-- Did it use 3–5 probes, at least two depths, and a transfer or ambiguity probe?
+- Did the agent start with a short unaided attempt and then teach?
+- If a multi-probe assessment was used, was it requested or required, with a blueprint shown first?
 - Did it avoid revealing expected answers?
 - Were `I do not know`, `I am unsure`, and requests for more information accepted as valid signals?
 - Did the agent distinguish foundation, application, transfer, ambiguity, overconfidence, and hint-dependence patterns?
@@ -52,19 +52,20 @@ Use this checklist to review this framework, a generated learner workspace, or a
 
 ## 7. Capability-map quality
 
-- Is depth assigned per capability?
+- Are depth, modes, relationships, and paths used only where they change teaching?
+- If depth is used, is it assigned per capability?
 - Are relationships limited to `required-for`, `supports`, and `co-learn`?
 - Does every relationship have rationale, confidence, and basis?
 - Is the graph sparse rather than complete?
 - Are `required-for` cycles and self-loops absent?
 - Does every relationship affect sequencing, remediation, or practice?
-- Are there a few observable application paths with proof or artifacts?
+- If application paths are used, do they have proof or artifacts?
 - Is the learner-facing focus on useful outcomes rather than graph complexity?
 
 ## 8. Curriculum quality
 
 - Is the workload compatible with actual time?
-- Does each cycle have one primary capability and a visible application path?
+- Does each cycle have one primary capability?
 - Were genuine prerequisites checked without creating unnecessary delays?
 - Is the first cycle small enough to start?
 - Is the plan a priority queue rather than fabricated long-range certainty?
@@ -73,13 +74,13 @@ Use this checklist to review this framework, a generated learner workspace, or a
 
 - Does the learner attempt before receiving a complete answer when useful?
 - Is feedback specific to reasoning, assumptions, uncertainty, and criteria?
-- Is transfer tested?
+- Is transfer tested where it matters?
 - Does the tutor use capability relationships only when they help?
 - Is AI contribution transparent?
 
-## 10. Automation quality
+## 10. Automation quality (if one was built)
 
-- Was a working automation actually built?
+- Did it actually run, on a repeated task the learner can judge?
 - Is it the simplest credible level?
 - Can it run with the learner's available tools and budget?
 - Are human judgment and high-stakes actions protected?
@@ -118,7 +119,6 @@ Use this checklist to review this framework, a generated learner workspace, or a
 - one total score hiding different failure patterns;
 - uncertainty treated as ordinary failure;
 - dense capability graph with no decision consumer;
-- application paths missing or vague;
 - source completion treated as capability evidence;
 - automation proposed but never run;
 - unnecessary paid tooling;

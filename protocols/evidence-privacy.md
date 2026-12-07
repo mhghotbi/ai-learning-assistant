@@ -19,7 +19,7 @@ Lower levels may support learning but should not be presented as proof of high c
 Record:
 
 - capability;
-- target depth;
+- target depth (optional);
 - context;
 - learner contribution;
 - AI contribution;
@@ -27,7 +27,7 @@ Record:
 - direct observations;
 - interpretation;
 - limitations;
-- reviewer judgment;
+- reviewer judgment (optional);
 - next proof required.
 
 ## Storage boundary

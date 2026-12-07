@@ -4,6 +4,8 @@
 
 Determine what the learner actually demonstrated, whether the learning system remains well calibrated, and whether its sources, structures, and automation still deserve continued use.
 
+A review is optional and does not gate cycle completion.
+
 ## Review questions
 
 ### Capability
@@ -12,11 +14,10 @@ Determine what the learner actually demonstrated, whether the learning system re
 - Which evidence is direct and which is inferred?
 - Can the learner perform in a changed context?
 - What remains dependent on guidance?
-- Is the target depth still necessary?
-- Should the mode change for the next cycle?
+- If depth or mode is used, should it change?
 - Was uncertainty calibrated, or did the learner answer beyond the evidence?
 
-### Capability relationships and application paths
+### Capability relationships and application paths (if recorded)
 
 - Did any `required-for`, `supports`, or `co-learn` relationship actually affect sequencing, remediation, or practice?
 - Is the rationale still supported?
@@ -43,7 +44,7 @@ Do not preserve graph entries merely because they already exist.
 - Did the tutor make unsupported or stale claims?
 - Did every new field, table, or file have a real reader and decision effect?
 
-### Automation
+### Automation (if one exists)
 
 - Does it run in the learner's actual environment?
 - Did it pass the defined test cases?
@@ -70,12 +71,7 @@ Do not preserve graph entries merely because they already exist.
 ## Required outputs
 
 1. evidence review;
-2. capability-map updates;
-3. relationship and application-path review;
-4. learner-provided source review, when applicable;
-5. automation evaluation;
-6. false-progress or unnecessary-complexity warning, when applicable;
-7. next-cycle recommendation;
-8. decisions requiring learner approval.
+2. remaining gap;
+3. next-step recommendation and decisions requiring learner approval.
 
 Never upgrade a capability solely because the learner completed scheduled tasks, finished a source, or produced more files.

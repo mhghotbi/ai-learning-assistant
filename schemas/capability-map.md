@@ -1,14 +1,16 @@
 # Schema: Capability Map
 
-The map has three small parts. Do not turn it into a complete knowledge graph.
+Only the capability table is required. Do not turn the map into a knowledge graph.
 
 ## 1. Capabilities
 
-| Capability | Why it matters | Current demonstrated depth | Target depth | Learning mode | Evidence | Confidence | Gap/failure pattern | Next proof |
-|---|---|---|---|---|---|---|---|---|
-| Example |  | Awareness | Execution | Guided Growth |  | Low |  |  |
+| Capability | Why it matters | Evidence | Confidence | Gap/failure pattern | Next proof |
+|---|---|---|---|---|---|
+| Example |  |  | Low |  |  |
 
-## 2. Sparse relationships
+Add depth or learning mode columns only when they change the teaching.
+
+## 2. Sparse relationships (optional)
 
 Use relationships only when they change sequencing, remediation, or cycle design.
 
@@ -32,17 +34,17 @@ Rules:
 - Self-loops are not allowed.
 - Low-confidence relationships remain assumptions and must not silently force a long curriculum.
 
-## 3. Application paths
+## 3. Application paths (optional)
 
 Application paths answer: “What useful thing will the learner be able to do?”
 
 | Observable outcome: “You can…” | Capability path, usually 3–5 items | Proof or artifact | Why this matters now |
 |---|---|---|---|
-| Example outcome | A → B → C | artifact + transfer test |  |
+| Example outcome | A → B → C | artifact |  |
 
 Prefer a few useful paths over a complete graph. A capability may appear in more than one path.
 
-## Allowed depths
+## Allowed depths (if used)
 
 - Awareness
 - Conversation
@@ -57,6 +59,6 @@ Prefer a few useful paths over a complete graph. A capability may appear in more
 - Do not infer current depth from title or years of experience alone.
 - Record `Unknown` when evidence is insufficient.
 - Use different learning modes for different capabilities when needed.
-- Revisit the map after every cycle, but change only entries supported by evidence.
+- Revisit the map when new evidence appears, but change only entries supported by evidence.
 - Designer writes the initial map; Tutor reads it for sequencing and prerequisite gaps; Reviewer updates or removes unsupported relationships and paths.
 - If a relationship or path does not affect a cycle, exercise, proof, or decision after repeated use, simplify or remove it.

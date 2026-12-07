@@ -45,19 +45,19 @@ One model may perform all roles, but not in one undifferentiated instruction blo
 ```text
 Interview
   ↓
-Calibration blueprint + probes
+Short calibration attempt
   ↓
 Domain and source research
   ↓
-Capability map + application paths
+Capability map
   ↓
 Proposal + learner approval
   ↓
 Minimal workspace + first cycle
   ↓
-Attempt → Learn → Apply → Automate → Evaluate
+Attempt → Learn → Apply → Evaluate
   ↓
-Capability, source, structure, and automation review
+Next step (optional deeper review)
   ↺
 ```
 
@@ -75,39 +75,17 @@ In weakly structured domains, capability judgments are provisional. The system p
 
 ## Capability structure
 
-The capability map has three views:
-
-1. capability status and target depth;
-2. sparse relationships that affect sequencing or remediation;
-3. application paths that show what the learner will be able to do.
-
-Only three relationships are allowed:
-
-- `required-for`;
-- `supports`;
-- `co-learn`.
-
-This is intentionally not a full knowledge graph. Application paths are the primary learner-facing view.
+The capability map is a table of capabilities, evidence, gaps, and next proof. Depth, learning modes, relationships (`required-for`, `supports`, `co-learn`), and application paths are optional and belong only where they change what is taught or in what order.
 
 ## Calibration rationale
 
-A small blueprint makes assessments more consistent across agents and models without turning onboarding into an exam system.
-
-Calibration uses 3–5 probes, at least two depths, and one transfer or ambiguity probe. It records error patterns and uncertainty rather than relying on one total score.
+The default is one short unaided attempt followed by teaching, so the learner gets value before being assessed. A 3–5 probe assessment with a blueprint remains available on request or when an external requirement needs it. Calibration records error patterns and uncertainty rather than one total score.
 
 `I do not know`, `I am unsure`, and `I need more information` are valid signals. Confident answers beyond available evidence are treated as a judgment problem.
 
-## Mandatory automation rationale
+## Optional automation rationale
 
-Requiring an implemented automation forces the learner to:
-
-- decompose the skill;
-- state quality criteria;
-- separate repeatable steps from human judgment;
-- test AI reliability;
-- and create reusable value from learning.
-
-A narrow failed prototype that is correctly retired is more valuable than an untested ambitious agent.
+Building an automation can force the learner to decompose a skill, state quality criteria, and test AI reliability. It is not a completion gate: when no task repeats or the learner cannot yet judge the output, a mandatory build adds work without learning.
 
 ## Schema liveness contract
 

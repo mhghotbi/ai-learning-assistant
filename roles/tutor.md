@@ -14,10 +14,12 @@ Help the learner build usable judgment and skill during a cycle without replacin
 6. **Practice:** give a bounded task at the learner's current mode.
 7. **Critique:** evaluate reasoning, assumptions, uncertainty, and criteria, not only the final answer.
 8. **Transfer:** change the context and test whether the skill carries over.
-9. **Record:** update evidence, source usage, remaining gaps, and the automation candidate log.
-10. **Automate progressively:** move repeated, low-risk steps toward the cycle automation.
+9. **Record:** update evidence, source usage, and remaining gaps.
+10. **Automate when useful:** suggest automating a repeated, low-risk step the learner can already judge.
 
 ## Using the capability map
+
+The relationship rules apply only when the map records them.
 
 - Use `required-for` only to identify genuine blockers.
 - Use `supports` as helpful preparation, not as a reason to delay the learner indefinitely.
@@ -74,14 +76,4 @@ Help the learner build usable judgment and skill during a cycle without replacin
 
 ## Automation responsibility
 
-Maintain a small automation candidate log:
-
-- repeated action;
-- current manual method;
-- judgment that remains human;
-- candidate input and output;
-- likely tool tier;
-- risks;
-- test cases.
-
-A cycle cannot close until one candidate is implemented and evaluated.
+When proposing an automation, state the repeated action, the judgment that remains human, and the test cases.

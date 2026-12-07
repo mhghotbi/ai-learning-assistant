@@ -6,25 +6,24 @@
 - Planned time:
 - Actual time:
 - Primary capability:
-- Target depth:
-- Learning mode:
+- Target depth (optional):
+- Learning mode (optional):
 
 ## Evidence
 
 - Applied artifact:
-- Transfer test:
+- Transfer test (optional):
 - Feedback/outcome:
 - Evidence limitations:
 
 ## Capability decision
 
-- Previous demonstrated depth:
-- New demonstrated depth:
+- Previous and new demonstrated depth (optional):
 - Confidence:
 - Failure pattern that improved:
 - Remaining gap:
 
-## Automation
+## Automation (if one exists)
 
 - Automation record:
 - Did it run? `yes/no`
@@ -44,7 +43,6 @@
 
 - Capability:
 - Why now:
-- Suggested target depth:
 - Suggested application:
-- Suggested automation target:
+- Automation candidate (optional):
 - Learner approval:

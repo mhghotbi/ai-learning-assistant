@@ -12,7 +12,7 @@
 
 Link to evidence records. Do not list reading completion as demonstrated capability.
 
-## Automation registry
+## Automation registry (only if one exists)
 
 | Automation | Cycle | Status | Last evaluation | Decision |
 |---|---|---|---|---|

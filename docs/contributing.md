@@ -49,9 +49,9 @@ A domain pack should not be a static list of topics. It should include:
 - authoritative capability frameworks;
 - disagreements and assessment limits;
 - volatility map;
-- calibration probes;
+- calibration tasks;
 - valid evidence types;
 - practice environments;
-- application paths;
-- automation candidates;
+- application paths (optional);
+- automation candidates (optional);
 - source dates and update policy.

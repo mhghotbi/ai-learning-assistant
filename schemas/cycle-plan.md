@@ -7,10 +7,10 @@ cycle:
   duration: ""
   weekly_time_budget: ""
   primary_capability: ""
-  application_path: ""
+  application_path: "" # optional
   prerequisites_checked: []
-  target_depth: ""
-  learning_mode: "Foundations | Guided Growth | Accelerated Growth"
+  target_depth: "" # optional
+  learning_mode: "Foundations | Guided Growth | Accelerated Growth" # optional
   context: ""
   baseline:
     task: ""
@@ -28,15 +28,14 @@ cycle:
     environment: ""
     ownership_boundary: ""
     feedback_source: ""
-  transfer_test:
+  transfer_test: # optional
     task: ""
     pass_criteria: []
-  automation:
+  automation: # optional
     target: ""
     level: 1
     record: ""
-    must_run_before_completion: true
-  review:
+  review: # include only what applies
     evidence_record: ""
     capability_decision: ""
     relationship_or_path_changes: []

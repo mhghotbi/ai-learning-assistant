@@ -4,7 +4,7 @@
 
 - Date:
 - Capability:
-- Target depth:
+- Target depth (optional):
 - Context:
 - Artifact/reference:
 - Real-world or simulated:
@@ -31,15 +31,15 @@ State what the evidence appears to demonstrate.
 - Dependence on guidance:
 - Privacy/redaction limits:
 
-## Transfer result
+## Transfer result (optional)
 
 - New context:
 - Result:
 - Pass/partial/fail:
 
-## Reviewer judgment
+## Judgment
 
-- Demonstrated depth:
+- Demonstrated depth (optional):
 - Confidence:
 - Remaining gap:
 - Next proof required:

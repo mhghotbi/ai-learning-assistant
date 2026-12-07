@@ -1,10 +1,10 @@
-# Protocol: Mandatory Learning-to-Automation
+# Protocol: Learning-to-Automation
 
 ## Purpose
 
 Turn a demonstrated portion of the learned skill into a reusable AI-assisted workflow without automating away the judgment being learned.
 
-Automation construction is mandatory for every completed cycle. Complexity is not.
+Automation is optional. Propose one only when a task repeats, the learner can judge its output, and automating it does not remove the judgment being learned. A cycle may close without one.
 
 ## Entry criteria
 
@@ -15,7 +15,7 @@ Before choosing the automation target, the learner must be able to do at least o
 - explain which decisions require human judgment;
 - provide representative examples or test cases.
 
-If these conditions are not met, narrow the automation to a simpler subtask. Do not remove automation from the cycle.
+If these conditions are not met, narrow the automation to a simpler subtask or skip it.
 
 ## Automation ladder
 
@@ -72,7 +72,7 @@ Do not climb the ladder unless the lower level is inadequate.
 
 Possible tools include simple chat interfaces, local runners, open models, spreadsheets, shell scripts, Python, JavaScript, no-code tools, and free tiers. Specific tools must be researched at time of use because availability and capabilities change.
 
-## Mandatory automation specification
+## Automation specification
 
 Every automation record must include:
 

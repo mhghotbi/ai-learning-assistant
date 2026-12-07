@@ -25,6 +25,6 @@ Keep detailed access and source analysis in `sources/source-register.md` and its
 
 Review whether each source is still useful, correctly represented, and current enough for its assigned role.
 
-## Automation rule
+## Automation
 
-Every completed cycle must build and evaluate at least one reusable automation.
+Optional. See `protocols/automation.md` in the framework.

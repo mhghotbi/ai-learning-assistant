@@ -19,7 +19,7 @@ This workspace is generated from AI Learning Assistant after learner interview, 
 - Keep source-to-roadmap decisions traceable: included, supplemented, deferred, or excluded.
 - Record AI contribution to important artifacts.
 - Do not mark progress without evidence.
-- Every completed cycle must include a running automation and evaluation.
+- A cycle closes with evidence and a learner-approved next step; automation is optional.
 - Changes to goals, scope, source role, cost, or private data boundaries require learner approval.
 
 ## Suggested structure
@@ -35,7 +35,7 @@ sources/
   records/
 cycles/
 evidence/
-automations/
+automations/        # only if one is built
 reviews/
 archive/
 ```

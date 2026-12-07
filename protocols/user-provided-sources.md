@@ -56,8 +56,8 @@ For each material source, extract only what is useful for learning design:
 6. Practice, projects, assessments, and feedback model.
 7. Stable fundamentals versus time-sensitive material.
 8. Evidence quality, authority, context, and likely bias.
-9. Alignment with the learner's goal, current evidence, target depth, time, and practice environment.
-10. Gaps, outdated sections, unnecessary depth, and missing transfer or automation opportunities.
+9. Alignment with the learner's goal, current evidence, time, and practice environment.
+10. Gaps, outdated sections, unnecessary depth, and missing practice opportunities.
 
 Do not reproduce long copyrighted passages. Prefer structured notes, short compliant excerpts, section references, and paraphrase.
 

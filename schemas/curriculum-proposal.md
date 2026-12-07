@@ -11,7 +11,7 @@
 
 - Existing strengths:
 - Gaps:
-- Calibration blueprint: probes, capabilities, depths, task types, approximate time
+- Calibration attempt (or assessment blueprint, if used):
 - Findings:
 - Uncertainty and failure patterns:
 - Confidence and limitations:
@@ -57,8 +57,7 @@ If the learner provided no source, state that briefly rather than creating an em
 Link or embed:
 
 - capability rows;
-- only the sparse relationships that change sequencing or remediation;
-- 1–3 application paths that lead to observable outcomes.
+- optionally, relationships or application paths that change what is taught.
 
 ## 7. Practice environment
 
@@ -77,18 +76,17 @@ Link or embed:
 ## 9. First cycle
 
 - Primary capability:
-- Application path served:
+- Application path served (optional):
 - Prerequisites checked:
-- Target depth:
-- Learning mode:
+- Target depth (optional):
+- Learning mode (optional):
 - Baseline task:
 - Learning activities:
 - Learner-provided source sections used:
 - Supplementary current sources:
 - Applied artifact:
-- Transfer test:
-- Mandatory automation target:
-- Automation tool level:
+- Transfer test (optional):
+- Automation candidate and tool level (optional):
 - Success criteria:
 
 ## 10. Workspace proposal
