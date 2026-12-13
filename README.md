@@ -1,4 +1,33 @@
-# دستیار یادگیری مبتنی بر هوش مصنوعی
+# AI Learning Assistant · دستیار یادگیری مبتنی بر هوش مصنوعی
+
+## In English
+
+An open-source framework for building a **personal, evidence-based learning system** with an AI agent. It is not a ready-made course or a "magic prompt". It tells the agent how to find out what the learner actually needs, build a path from fresh research, keep tutoring along it, and turn repeated work into small automations where that helps.
+
+> Core rule: a skill is not proven by reading lessons and ticking them off. It is proven by doing the work, critiquing its quality and applying it somewhere new.
+
+**How it works**
+
+1. A short, staged interview about the learner's goal and level.
+2. Calibration from a short unaided attempt at a real task, not self-report alone. "I don't know" counts as a signal, not just a wrong answer.
+3. Research into current, credible methods and sources for the field. If the web is not available, the agent says freshness was not checked.
+4. Analysis of sources the learner brings (books, courses, syllabi, repositories), claiming only as much reading as it actually had access to.
+5. A simple capability map: each ability, why it matters, the evidence, confidence, gap and next proof.
+6. A proposal the learner reviews and approves before any workspace is created.
+7. Learning cycles that each close with teaching, practice, application, checkable evidence and one next step.
+
+**Three roles:** a *designer* builds the interview, calibration, research and proposal; a *tutor* runs each session; an optional *reviewer* checks what was really proven and what was only produced, and what to keep, simplify or remove.
+
+**Design limits stated up front**
+
+- Assessment is only as valid as the field allows. The agent labels each field `structured`, `partially structured` or `weakly structured`, and in weakly structured fields the output is a disciplined frame for practice and evidence, not a standardised test.
+- Not tied to one model or vendor. It runs agent-capable (web, files, tools), chat-assisted (the learner runs commands and pastes results) or on small local models (smaller steps, state kept in files). Equal results across models are not promised.
+- Every field, table or file must answer three questions: who writes it, who reads it, and what decision it changes. If none, it is not added; if unused for a few cycles, it is simplified or removed.
+- Every automation it builds names its input, output, the human decision boundary, test cases, failure modes and a keep / improve / replace / retire decision. It starts with the cheapest reliable tool.
+
+**Use it:** give the agent [`prompts/start.md`](prompts/start.md) and access to this repository (ChatGPT with the GitHub connection, Claude Code, Codex or Cursor), answer a few short questions, then review the proposal. Quality checks for the system itself are in [`evals/system-quality.md`](evals/system-quality.md). The rest of this README is in Persian.
+
+---
 
 چارچوبی متن‌باز برای ساختن یک **سیستم یادگیری شخصی و شواهدمحور** با کمک مدل‌های زبانی.
 
